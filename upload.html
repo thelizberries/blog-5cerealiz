@@ -796,6 +796,8 @@ Non vediamo l'ora di condividerla con voi! 🎵🎨
                 document.getElementById('password').value = '';
                 document.getElementById('imagePreview').innerHTML = '<p style="color: #999;">Seleziona un\'immagine per vedere l\'anteprima</p>';
                 document.getElementById('imagePreview').classList.remove('has-image');
+                document.getElementById('previewImage').style.display = 'none';
+                document.getElementById('previewImage').removeAttribute('src');
                 selectedImageFile = null;
                 selectedImageName = null;
                 updatePreview();
